@@ -1,0 +1,26 @@
+{
+    "visual": {
+        "name": "projectControlsGantt",
+        "displayName": "Project Controls Gantt",
+        "guid": "projectControlsGanttA97D1A20BA684AE8BCA3C6FF4CA6B626",
+        "visualClassName": "Visual",
+        "version": "1.0.0.0",
+        "description": "Schedule Gantt for project controls: baseline vs forecast bars, finish variance, critical path and float, data date line, milestones and WBS roll-ups with % complete.",
+        "supportUrl": "https://github.com/REPLACE-ME/project-controls-gantt",
+        "gitHubUrl": "https://github.com/REPLACE-ME/project-controls-gantt"
+    },
+    "apiVersion": "5.11.1",
+    "author": {
+        "name": "DataBert",
+        "email": "rathanr51@gmail.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": null,
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": [],
+    "version": "1.0.0.0"
+}
