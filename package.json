@@ -5,7 +5,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/REPLACE-ME/project-controls-gantt.git"
+    "url": "https://github.com/RathanRaju/project-controls-gantt.git"
   },
   "license": "UNLICENSED",
   "scripts": {
