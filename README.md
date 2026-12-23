@@ -65,3 +65,7 @@ Microsoft's one-month free trial. No plan ID needs hard-coding while there's a s
 3. `npm run lint && npm audit && pbiviz package`
 4. Update the `certification` branch to match the submitted package.
 5. Upload the new `.pbiviz` (and refreshed sample `.pbix`) in Partner Center → *Technical configuration*, then republish.
+
+## Privacy
+
+See [PRIVACY.md](PRIVACY.md). The visual runs entirely inside Power BI, makes no network requests and sends no data to DataBert.
